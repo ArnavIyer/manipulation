@@ -1,0 +1,21 @@
+{
+  "follower_reference_deg": [
+    13.911,
+    0.101,
+    -3.424,
+    -4.475,
+    13.235,
+    90.001
+  ],
+  "leader_reference_deg": [
+    181.318359375,
+    159.169921875,
+    3.1640625,
+    173.49609375,
+    241.69921875,
+    193.359375,
+    109.16015625
+  ],
+  "source_session": "calibration/results/gello_relative_gripper_live_20261113/reference.json",
+  "note": "Last mapping user confirmed working; preserve across process restarts"
+}

@@ -1,0 +1,30 @@
+# Virtual environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Raw recordings, datasets, and runtime logs
+recordings/
+datasets/
+rollout/logs/
+Log/
+OrbbecSDK.log.txt
+STOP
+
+# Calibration runs, raw CAN dumps, and debug images (keep canonical results/reports)
+calibration/results/*
+!calibration/results/static_geometry.json
+!calibration/results/static_geometry_80mm.json
+!calibration/results/gello_drop_20261113_report.md
+!calibration/results/handeye_20261113/
+calibration/results/handeye_20261113/*
+!calibration/results/handeye_20261113/result.json
+!calibration/results/handeye_20261113/validation_protocol.json
+!calibration/results/handeye_20261113/frozen_training22.json
+
+# OS / editor artifacts
+.DS_Store
+*.swp
+*.swo

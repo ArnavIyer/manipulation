@@ -1,0 +1,801 @@
+{
+  "status": "fit_computed_validation_metrics_reported",
+  "validation_passed": null,
+  "validation_note": "Metrics reported without automatic acceptance; review heldout pixel errors, excitation and systematic limitations.",
+  "optimizer_success": true,
+  "optimizer_message": "`ftol` termination condition is satisfied.",
+  "convention": "T_A_B maps B into A; translation metres; camera x right y down z forward; flange is SDK modified-DH link6, dh_is_offset=1",
+  "tag_family": "36h11",
+  "tag_id": 0,
+  "tag_black_square_m": 0.08,
+  "tag_size_source": "user measurement",
+  "T_flange_wrist_camera": [
+    [
+      -0.9594193687976245,
+      0.2745219724704226,
+      0.06443726722104326,
+      -0.006904830158720158
+    ],
+    [
+      -0.2819799382139289,
+      -0.9351070661473291,
+      -0.21462080347954,
+      0.059395051680812404
+    ],
+    [
+      0.0013376175972309747,
+      -0.2240813724348435,
+      0.9745695199968448,
+      0.08585164193353194
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_base_tag0": [
+    [
+      0.024885439959136686,
+      -0.9996281484966708,
+      -0.011148076567637515,
+      0.48325514592710833
+    ],
+    [
+      0.9996899352837171,
+      0.02489353197210455,
+      -0.0005876720097466645,
+      -0.001558228993888198
+    ],
+    [
+      0.0008649684834903295,
+      -0.011129995465925257,
+      0.9999376855736816,
+      0.012759380915666595
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_base_context_camera": [
+    [
+      -0.787514547368309,
+      0.5545438942744161,
+      -0.2688901392878752,
+      0.5843796386760904
+    ],
+    [
+      0.5906075558900852,
+      0.5544175440456925,
+      -0.5863479357684159,
+      0.5348315976540909
+    ],
+    [
+      -0.17607825705869465,
+      -0.6205660772047631,
+      -0.7641296952833756,
+      0.8025454530944722
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "wrist_mount_translation_mm": [
+    -6.904830158720158,
+    59.3950516808124,
+    85.85164193353194
+  ],
+  "wrist_mount_euler_xyz_deg": [
+    -12.948877233692125,
+    -0.07663986577805229,
+    -163.62157572196656
+  ],
+  "training_pose_count": 22,
+  "heldout_pose_count": 5,
+  "rejected_samples": [],
+  "training": {
+    "summary": {
+      "pixel_rms": {
+        "median": 2.8416289928368164,
+        "rms": 4.127834258949149,
+        "max": 8.848367444370346
+      },
+      "tag_base_translation_error_mm": {
+        "median": 6.264980218252183,
+        "rms": 6.185144748810775,
+        "max": 8.664132711770508
+      },
+      "tag_base_rotation_error_deg": {
+        "median": 0.754414790955422,
+        "rms": 0.8054865615534906,
+        "max": 1.2193337796496817
+      }
+    },
+    "poses": [
+      {
+        "pose": "pose_000",
+        "label": "baseline before lift",
+        "pixel_rms": 2.816290762780381,
+        "tag_base_translation_error_mm": 3.06746561072042,
+        "tag_base_rotation_error_deg": 0.9667343543159137,
+        "max_corner_std_px": 0.07326973856091007
+      },
+      {
+        "pose": "pose_001",
+        "label": "lift",
+        "pixel_rms": 1.5769674551621704,
+        "tag_base_translation_error_mm": 3.945243494507251,
+        "tag_base_rotation_error_deg": 0.9431458241390571,
+        "max_corner_std_px": 0.12547218485047532
+      },
+      {
+        "pose": "pose_002",
+        "label": "wrist_pitch_a",
+        "pixel_rms": 1.5853759593437153,
+        "tag_base_translation_error_mm": 3.3599255594597857,
+        "tag_base_rotation_error_deg": 0.7480890681566211,
+        "max_corner_std_px": 0.11617751224068912
+      },
+      {
+        "pose": "pose_003",
+        "label": "wrist_roll_a",
+        "pixel_rms": 2.8669672228932512,
+        "tag_base_translation_error_mm": 3.067794340719289,
+        "tag_base_rotation_error_deg": 0.8002767095823943,
+        "max_corner_std_px": 0.07409788420869683
+      },
+      {
+        "pose": "pose_004",
+        "label": "translated_a",
+        "pixel_rms": 2.310798384174436,
+        "tag_base_translation_error_mm": 4.665982212010149,
+        "tag_base_rotation_error_deg": 0.8146543015205991,
+        "max_corner_std_px": 0.06075994113556408
+      },
+      {
+        "pose": "pose_005",
+        "label": "opposite_a",
+        "pixel_rms": 6.236974724803056,
+        "tag_base_translation_error_mm": 7.1721646422886245,
+        "tag_base_rotation_error_deg": 1.038471515331105,
+        "max_corner_std_px": 0.08841235170207971
+      },
+      {
+        "pose": "pose_006",
+        "label": "independent_axes_a",
+        "pixel_rms": 8.232291066483153,
+        "tag_base_translation_error_mm": 7.748340210361735,
+        "tag_base_rotation_error_deg": 1.2193337796496817,
+        "max_corner_std_px": 0.13036529378891717
+      },
+      {
+        "pose": "pose_007",
+        "label": "sweep_07",
+        "pixel_rms": 5.025757155319119,
+        "tag_base_translation_error_mm": 6.853161068558768,
+        "tag_base_rotation_error_deg": 0.8784420615099665,
+        "max_corner_std_px": 0.06676468386429296
+      },
+      {
+        "pose": "pose_008",
+        "label": "sweep_08",
+        "pixel_rms": 1.3665586225546213,
+        "tag_base_translation_error_mm": 7.060979696736586,
+        "tag_base_rotation_error_deg": 0.6775610052819729,
+        "max_corner_std_px": 0.10281727705012343
+      },
+      {
+        "pose": "pose_009",
+        "label": "sweep_09",
+        "pixel_rms": 2.959423195488302,
+        "tag_base_translation_error_mm": 7.561156688319281,
+        "tag_base_rotation_error_deg": 0.8970759079747582,
+        "max_corner_std_px": 0.1437218763677914
+      },
+      {
+        "pose": "pose_010",
+        "label": "sweep_10",
+        "pixel_rms": 7.215353202132646,
+        "tag_base_translation_error_mm": 7.171463506262287,
+        "tag_base_rotation_error_deg": 0.8290200733966002,
+        "max_corner_std_px": 0.09606787532227623
+      },
+      {
+        "pose": "pose_011",
+        "label": "sweep_11",
+        "pixel_rms": 3.978992263337455,
+        "tag_base_translation_error_mm": 5.288086126775297,
+        "tag_base_rotation_error_deg": 0.5721341396985256,
+        "max_corner_std_px": 0.16118811483579412
+      },
+      {
+        "pose": "pose_012",
+        "label": "sweep_12",
+        "pixel_rms": 3.293381775086577,
+        "tag_base_translation_error_mm": 5.891472764575556,
+        "tag_base_rotation_error_deg": 0.748438311893917,
+        "max_corner_std_px": 0.1762808857434095
+      },
+      {
+        "pose": "pose_013",
+        "label": "sweep_13",
+        "pixel_rms": 8.848367444370346,
+        "tag_base_translation_error_mm": 7.780795299214267,
+        "tag_base_rotation_error_deg": 0.8871450191569741,
+        "max_corner_std_px": 0.0882880350804436
+      },
+      {
+        "pose": "pose_014",
+        "label": "sweep_14",
+        "pixel_rms": 2.813062708552612,
+        "tag_base_translation_error_mm": 5.581326678397605,
+        "tag_base_rotation_error_deg": 0.6188697106065385,
+        "max_corner_std_px": 0.1122918130802021
+      },
+      {
+        "pose": "pose_015",
+        "label": "sweep_15",
+        "pixel_rms": 1.7020575612692452,
+        "tag_base_translation_error_mm": 6.2138900921511535,
+        "tag_base_rotation_error_deg": 0.6092145294147704,
+        "max_corner_std_px": 0.1386347386890248
+      },
+      {
+        "pose": "pose_016",
+        "label": "sweep_16",
+        "pixel_rms": 3.84975077187216,
+        "tag_base_translation_error_mm": 8.664132711770508,
+        "tag_base_rotation_error_deg": 0.7272316653694395,
+        "max_corner_std_px": 0.11045049585484189
+      },
+      {
+        "pose": "pose_017",
+        "label": "sweep_17",
+        "pixel_rms": 1.8165347333921533,
+        "tag_base_translation_error_mm": 7.0696713995414315,
+        "tag_base_rotation_error_deg": 0.5967471951246892,
+        "max_corner_std_px": 0.10162912174584905
+      },
+      {
+        "pose": "pose_018",
+        "label": "sweep_18",
+        "pixel_rms": 2.2450693606338534,
+        "tag_base_translation_error_mm": 6.3160703443532125,
+        "tag_base_rotation_error_deg": 0.5998977517750744,
+        "max_corner_std_px": 0.22269889123927222
+      },
+      {
+        "pose": "pose_019",
+        "label": "sweep_19",
+        "pixel_rms": 2.9674843191863136,
+        "tag_base_translation_error_mm": 6.466740286697294,
+        "tag_base_rotation_error_deg": 0.7143237182264975,
+        "max_corner_std_px": 0.06276223618130722
+      },
+      {
+        "pose": "pose_020",
+        "label": "tag43_train_20",
+        "pixel_rms": 1.8026814012896006,
+        "tag_base_translation_error_mm": 5.624016721460915,
+        "tag_base_rotation_error_deg": 0.7321283796744567,
+        "max_corner_std_px": 0.09854962677775685
+      },
+      {
+        "pose": "pose_021",
+        "label": "tag43_train_21",
+        "pixel_rms": 1.6590998383705726,
+        "tag_base_translation_error_mm": 5.091074534002251,
+        "tag_base_rotation_error_deg": 0.760391270016927,
+        "max_corner_std_px": 0.14079547081856977
+      }
+    ],
+    "primary_metric": "pixel_rms",
+    "pose_error_note": "Translation and rotation errors select the planar PnP branch using fitted geometry; these errors are branch-conditioned."
+  },
+  "heldout": {
+    "summary": {
+      "pixel_rms": {
+        "median": 3.108756807629854,
+        "rms": 3.5050572273863616,
+        "max": 4.785867178871633
+      },
+      "tag_base_translation_error_mm": {
+        "median": 4.261258642475579,
+        "rms": 4.362823007387592,
+        "max": 5.089530992181179
+      },
+      "tag_base_rotation_error_deg": {
+        "median": 0.8315364370591574,
+        "rms": 0.907414607211379,
+        "max": 1.1255752432099881
+      }
+    },
+    "poses": [
+      {
+        "pose": "pose_022",
+        "label": "heldout_22_retry",
+        "pixel_rms": 4.785867178871633,
+        "tag_base_translation_error_mm": 5.089530992181179,
+        "tag_base_rotation_error_deg": 1.1255752432099881,
+        "max_corner_std_px": 0.1531355968289496
+      },
+      {
+        "pose": "pose_023",
+        "label": "heldout_23",
+        "pixel_rms": 3.872597966983176,
+        "tag_base_translation_error_mm": 4.319021148253883,
+        "tag_base_rotation_error_deg": 0.8315364370591574,
+        "max_corner_std_px": 0.09866905176146337
+      },
+      {
+        "pose": "pose_024",
+        "label": "heldout_24",
+        "pixel_rms": 2.445123990408337,
+        "tag_base_translation_error_mm": 4.157935223266954,
+        "tag_base_rotation_error_deg": 0.8278289365838982,
+        "max_corner_std_px": 0.09486646905917226
+      },
+      {
+        "pose": "pose_025",
+        "label": "heldout_25",
+        "pixel_rms": 3.108756807629854,
+        "tag_base_translation_error_mm": 3.8944965053981915,
+        "tag_base_rotation_error_deg": 0.9363452476419512,
+        "max_corner_std_px": 0.05843404267816812
+      },
+      {
+        "pose": "pose_026",
+        "label": "heldout_26",
+        "pixel_rms": 2.8075952256563874,
+        "tag_base_translation_error_mm": 4.261258642475579,
+        "tag_base_rotation_error_deg": 0.7723928414941127,
+        "max_corner_std_px": 0.14507541585832837
+      }
+    ],
+    "primary_metric": "pixel_rms",
+    "pose_error_note": "Translation and rotation errors select the planar PnP branch using fitted geometry; these errors are branch-conditioned."
+  },
+  "context_training_tag0_reprojection_rms_px": 0.23453704222104993,
+  "context_heldout_tag0_pixel_rms": 0.7561359373131936,
+  "context_tag0_metric_note": "Context heldout tag0 reprojection measures camera/tag stability only: base and hand-eye transforms cancel algebraically.",
+  "selected_context_branch_index": 0,
+  "context_transform_hypotheses": [
+    {
+      "branch_index": 0,
+      "T_base_context_camera": [
+        [
+          -0.787514547368309,
+          0.5545438942744161,
+          -0.2688901392878752,
+          0.5843796386760904
+        ],
+        [
+          0.5906075558900852,
+          0.5544175440456925,
+          -0.5863479357684159,
+          0.5348315976540909
+        ],
+        [
+          -0.17607825705869465,
+          -0.6205660772047631,
+          -0.7641296952833756,
+          0.8025454530944722
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "branch_index": 1,
+      "T_base_context_camera": [
+        [
+          -0.8164967126403465,
+          0.5758476071747598,
+          -0.04162513133445843,
+          0.36375092846981383
+        ],
+        [
+          0.4765240019793582,
+          0.7128592362351046,
+          0.5145450270402774,
+          -0.5389962423663178
+        ],
+        [
+          0.32597238193608385,
+          0.4002889489174122,
+          -0.856452429262425,
+          0.7974349407807754
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "planar_context_candidates": [
+    {
+      "T_camera_tag": [
+        [
+          0.570674481197369,
+          0.8038837671782039,
+          -0.16763509590026995,
+          -0.09809472034732845
+        ],
+        [
+          0.5675089374141623,
+          -0.533629377809475,
+          -0.6270353204515046,
+          0.13665254428614607
+        ],
+        [
+          -0.5935185274826406,
+          0.262698641043405,
+          -0.7607398908488934,
+          0.9452014372359555
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reprojection_rms_px": 0.23453704222104993
+    },
+    {
+      "T_camera_tag": [
+        [
+          0.4563393246175017,
+          0.8244273914560707,
+          0.33477439720591107,
+          -0.09725524904873176
+        ],
+        [
+          0.727314662117335,
+          -0.5623431073740257,
+          0.393425484505099,
+          0.13783691430687103
+        ],
+        [
+          0.5126088207169179,
+          0.0639508077029814,
+          -0.856237403479518,
+          0.9435989678058342
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "reprojection_rms_px": 1.1582679322280667
+    }
+  ],
+  "conditioning": {
+    "jacobian_singular_values": [
+      14726.95784534407,
+      6906.552382359747,
+      2428.9082275062638,
+      1412.1641175848163,
+      979.998812677223,
+      817.445460885727,
+      606.0968053355439,
+      356.17349054385767,
+      281.47838613280925,
+      172.11915581163942,
+      88.24242442075743,
+      74.31566160380942
+    ],
+    "jacobian_condition_number": 198.16762076150536,
+    "jacobian_units": "rotation radians, translation metres; parameter scaling affects condition number",
+    "relative_rotation_axis_singular_values": [
+      4.690814815405343,
+      2.868842405862728,
+      2.693226551525373
+    ],
+    "max_pair_rotation_deg": 42.75959189284261
+  },
+  "solver": {
+    "initializers": [
+      {
+        "method": "DANIILIDIS",
+        "corner_rms_px": 4.127834258949149
+      },
+      {
+        "method": "PARK",
+        "corner_rms_px": 4.127834261299218
+      },
+      {
+        "method": "HORAUD",
+        "corner_rms_px": 4.127834265706547
+      },
+      {
+        "method": "TSAI",
+        "corner_rms_px": 4.127834276187505
+      },
+      {
+        "method": "ANDREFF",
+        "corner_rms_px": 4.127834279045248
+      }
+    ]
+  },
+  "cameras": {
+    "CV2L7610012F": {
+      "serial": "CV2L7610012F",
+      "width": 1280,
+      "height": 800,
+      "fps": 30,
+      "intrinsic": {
+        "fx": 615.2506103515625,
+        "fy": 615.3115234375,
+        "cx": 636.2455444335938,
+        "cy": 406.3211669921875,
+        "width": 1280,
+        "height": 800
+      },
+      "distortion": {
+        "k1": -1.0885311365127563,
+        "k2": 0.5517086386680603,
+        "p1": -0.00011054671631427482,
+        "p2": 8.484441787004471e-05,
+        "k3": -0.08696923404932022,
+        "k4": -1.068986415863037,
+        "k5": 0.5252923369407654,
+        "k6": -0.07691426575183868
+      },
+      "distortion_model": "OBCameraDistortionModel.BROWN_CONRADY_K6",
+      "properties_before": {
+        "COLOR_AUTO_EXPOSURE_BOOL": true,
+        "COLOR_EXPOSURE_INT": 156,
+        "COLOR_GAIN_INT": 16,
+        "COLOR_AUTO_WHITE_BALANCE_BOOL": true,
+        "COLOR_WHITE_BALANCE_INT": 4600
+      }
+    },
+    "CV2L7610005W": {
+      "serial": "CV2L7610005W",
+      "width": 1280,
+      "height": 800,
+      "fps": 30,
+      "intrinsic": {
+        "fx": 612.8438720703125,
+        "fy": 613.0289306640625,
+        "cx": 643.2153930664062,
+        "cy": 397.5659484863281,
+        "width": 1280,
+        "height": 800
+      },
+      "distortion": {
+        "k1": -0.9345277547836304,
+        "k2": 0.2479379028081894,
+        "p1": 0.00011100261326646432,
+        "p2": -4.238390829414129e-06,
+        "k3": 0.06668651849031448,
+        "k4": -0.9148931503295898,
+        "k5": 0.21986933052539825,
+        "k6": 0.07772693783044815
+      },
+      "distortion_model": "OBCameraDistortionModel.BROWN_CONRADY_K6",
+      "properties_before": {
+        "COLOR_AUTO_EXPOSURE_BOOL": true,
+        "COLOR_EXPOSURE_INT": 156,
+        "COLOR_GAIN_INT": 16,
+        "COLOR_AUTO_WHITE_BALANCE_BOOL": true,
+        "COLOR_WHITE_BALANCE_INT": 4600
+      }
+    }
+  },
+  "limitations": [
+    "Residuals test internal geometric consistency, not independent metrology or robot absolute accuracy.",
+    "Factory intrinsics retained; table tag flatness and size errors can cause systematic bias.",
+    "Context camera planar PnP ambiguity retained; physical branch validation is required.",
+    "No camera-to-robot latency or gripper-tip transform is calibrated."
+  ],
+  "other_tag_cross_camera_validation": {
+    "tag_id": 43,
+    "wrist_pose_count": 2,
+    "wrist_source_poses": [
+      "pose_002",
+      "pose_003"
+    ],
+    "selected_context_branch_index": 0,
+    "branch_selection_status": "selected_by_training_tag43_cross_camera_agreement_requires_physical_review",
+    "context_branch_scores": [
+      {
+        "branch_index": 0,
+        "positive_depth": true,
+        "training_context_prediction_corner_rms_px": 9.33696081097461,
+        "heldout_context_prediction_corner_rms_px": 9.256495593613668
+      },
+      {
+        "branch_index": 1,
+        "positive_depth": true,
+        "training_context_prediction_corner_rms_px": 48.63451717012012,
+        "heldout_context_prediction_corner_rms_px": 48.65531084993719
+      }
+    ],
+    "note": "Tag43 base pose uses training wrist views only. Training context tag43 pixels select the context branch, so their error is a branch-selection diagnostic. Heldout tag43 predictions exclude heldout pixels from fitting and selection. Shared intrinsics, tag sizes, robot kinematics and tag0 hand-eye errors remain systematic limitations.",
+    "status": "other_tag_cross_camera_metrics_reported",
+    "T_base_other_tag": [
+      [
+        0.04147066956641573,
+        -0.9988409519846027,
+        -0.024432277916842788,
+        0.27816358771215494
+      ],
+      [
+        0.9991212198066048,
+        0.04160631582576992,
+        -0.005069774705891956,
+        0.223844069674796
+      ],
+      [
+        0.006080435664931726,
+        -0.02420056036332572,
+        0.999688632115133,
+        0.0051953156228985685
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "view_support": "two_view_cross_camera_consistency_only",
+    "fit_success": true,
+    "fit_message": "`ftol` termination condition is satisfied.",
+    "wrist_fit_corner_rms_px": 2.2995433802887084,
+    "context_observation_pose_count": 27,
+    "context_training_pose_count": 22,
+    "context_heldout_pose_count": 5,
+    "context_prediction_corner_rms_px": 9.33696081097461,
+    "heldout_wrist_pose_count": 0,
+    "heldout_wrist_predictions": []
+  },
+  "bootstrap_uncertainty": {
+    "successful_resamples": 40,
+    "requested_resamples": 40,
+    "wrist_mount_translation_std_mm": [
+      3.5035287471704293,
+      4.279501017189164,
+      3.151090698651498
+    ],
+    "wrist_mount_rotation_deviation_deg_p95": 1.431380886410441,
+    "base_tag_translation_std_mm": [
+      2.9075618271676285,
+      0.6720369522429326,
+      4.173031639841759
+    ],
+    "note": "Whole-pose bootstrap estimates sensitivity to this dataset; excludes tag-size, intrinsics, kinematic-model, and mounting systematics."
+  },
+  "spatial_collection_completed": true,
+  "absolute_accuracy_validated": false,
+  "accuracy_assessment": "Provisional geometry with held-out internal-consistency measurements; systematic residuals prevent a precision-calibration claim.",
+  "validation_protocol": "calibration/results/handeye_20261113/validation_protocol.json",
+  "final_capture_state": {
+    "cameras": [
+      {
+        "serial": "CV2L7610012F",
+        "width": 1280,
+        "height": 800,
+        "fps": 30,
+        "intrinsic": {
+          "fx": 615.2506103515625,
+          "fy": 615.3115234375,
+          "cx": 636.2455444335938,
+          "cy": 406.3211669921875,
+          "width": 1280,
+          "height": 800
+        },
+        "distortion": {
+          "k1": -1.0885311365127563,
+          "k2": 0.5517086386680603,
+          "p1": -0.00011054671631427482,
+          "p2": 8.484441787004471e-05,
+          "k3": -0.08696923404932022,
+          "k4": -1.068986415863037,
+          "k5": 0.5252923369407654,
+          "k6": -0.07691426575183868
+        },
+        "distortion_model": "OBCameraDistortionModel.BROWN_CONRADY_K6",
+        "properties_before": {
+          "COLOR_AUTO_EXPOSURE_BOOL": true,
+          "COLOR_EXPOSURE_INT": 156,
+          "COLOR_GAIN_INT": 16,
+          "COLOR_AUTO_WHITE_BALANCE_BOOL": true,
+          "COLOR_WHITE_BALANCE_INT": 4600
+        },
+        "frames_received": 4668,
+        "frame_index_gaps": 0,
+        "properties_after": {
+          "COLOR_AUTO_EXPOSURE_BOOL": true,
+          "COLOR_EXPOSURE_INT": 156,
+          "COLOR_GAIN_INT": 16,
+          "COLOR_AUTO_WHITE_BALANCE_BOOL": true,
+          "COLOR_WHITE_BALANCE_INT": 4600
+        }
+      },
+      {
+        "serial": "CV2L7610005W",
+        "width": 1280,
+        "height": 800,
+        "fps": 30,
+        "intrinsic": {
+          "fx": 612.8438720703125,
+          "fy": 613.0289306640625,
+          "cx": 643.2153930664062,
+          "cy": 397.5659484863281,
+          "width": 1280,
+          "height": 800
+        },
+        "distortion": {
+          "k1": -0.9345277547836304,
+          "k2": 0.2479379028081894,
+          "p1": 0.00011100261326646432,
+          "p2": -4.238390829414129e-06,
+          "k3": 0.06668651849031448,
+          "k4": -0.9148931503295898,
+          "k5": 0.21986933052539825,
+          "k6": 0.07772693783044815
+        },
+        "distortion_model": "OBCameraDistortionModel.BROWN_CONRADY_K6",
+        "properties_before": {
+          "COLOR_AUTO_EXPOSURE_BOOL": true,
+          "COLOR_EXPOSURE_INT": 156,
+          "COLOR_GAIN_INT": 16,
+          "COLOR_AUTO_WHITE_BALANCE_BOOL": true,
+          "COLOR_WHITE_BALANCE_INT": 4600
+        },
+        "frames_received": 4654,
+        "frame_index_gaps": 0,
+        "properties_after": {
+          "COLOR_AUTO_EXPOSURE_BOOL": true,
+          "COLOR_EXPOSURE_INT": 156,
+          "COLOR_GAIN_INT": 16,
+          "COLOR_AUTO_WHITE_BALANCE_BOOL": true,
+          "COLOR_WHITE_BALANCE_INT": 4600
+        }
+      }
+    ],
+    "final_arm": {
+      "q_deg": [
+        9.237,
+        11.964,
+        -13.963,
+        8.003,
+        37.018,
+        72.022
+      ],
+      "motors_enabled": true,
+      "verified_utc": "2026-11-13T18:42:54.711112+00:00"
+    },
+    "samples": 27,
+    "moves": 27,
+    "errors": [],
+    "camera_counts_scope": "current recording segment only; appended frame logs retain all segments",
+    "segment": 2
+  },
+  "acquisition_notes": [
+    "One read-only joint-limit query was incomplete before motion; no stop/reset/enable was sent for that refusal. Bounded query retries were added, live hold rechecked.",
+    "Initial recorder process exited with status143 without final metadata; existing raw logs were retained. A restart with a3-second camera warmup received no frames; subsequent8-second read-only inspection succeeded. Recorder resumed with up to12-second startup and profile/holding checks. Recording segment IDs preserve the discontinuity.",
+    "22 training poses000\u2013021 and five wholly excluded heldout poses022\u2013026. No corrected tag detections used in fitted geometry or secondary tag43 check."
+  ],
+  "final_passive_arm_report": "calibration/results/handeye_20261113_final_arm/report.json",
+  "session_report": "calibration/results/handeye_20261113/session_report.json"
+}

@@ -1,0 +1,91 @@
+{
+  "training_poses": [
+    "pose_000",
+    "pose_001",
+    "pose_002",
+    "pose_003",
+    "pose_004",
+    "pose_005",
+    "pose_006",
+    "pose_007",
+    "pose_008",
+    "pose_009",
+    "pose_010",
+    "pose_011",
+    "pose_012",
+    "pose_013",
+    "pose_014",
+    "pose_015",
+    "pose_016",
+    "pose_017",
+    "pose_018",
+    "pose_019",
+    "pose_020",
+    "pose_021"
+  ],
+  "heldout_poses": [
+    "pose_022",
+    "pose_023",
+    "pose_024",
+    "pose_025",
+    "pose_026"
+  ],
+  "note": "Holdout list and target plan committed before capture; holdout pixels excluded from hand-eye, base-tag fitting, and context branch selection. Previous heldout_plan was an unexecuted draft with IDs20\u201324; this replaces it after two additional targeted training poses.",
+  "planned_heldout_targets": [
+    {
+      "id": "heldout_22",
+      "target": [
+        9.24,
+        17,
+        -15,
+        -4,
+        37,
+        60
+      ]
+    },
+    {
+      "id": "heldout_23",
+      "target": [
+        3.24,
+        14,
+        -12,
+        2,
+        31,
+        66
+      ]
+    },
+    {
+      "id": "heldout_24",
+      "target": [
+        -2.76,
+        10,
+        -10,
+        8,
+        25,
+        72
+      ]
+    },
+    {
+      "id": "heldout_25",
+      "target": [
+        3.24,
+        8,
+        -10,
+        14,
+        31,
+        78
+      ]
+    },
+    {
+      "id": "heldout_26",
+      "target": [
+        9.24,
+        12,
+        -14,
+        8,
+        37,
+        72
+      ]
+    }
+  ]
+}
